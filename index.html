@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>母親節拉霸遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>母親節拉霸遊戲</h1>
+        <p>祝媽媽母親節快樂！🎉 拉桿獲取獎勵吧！</p>
+        
+        <div id="slot-machine">
+            <div class="reel" id="reel1">
+                <div class="symbol">🌸</div>
+                <div class="symbol">❤️</div>
+                <div class="symbol">🎁</div>
+                <div class="symbol">👩</div>
+                <div class="symbol">🌹</div>
+            </div>
+            <div class="reel" id="reel2">
+                <div class="symbol">🌸</div>
+                <div class="symbol">❤️</div>
+                <div class="symbol">🎁</div>
+                <div class="symbol">👩</div>
+                <div class="symbol">🌹</div>
+            </div>
+            <div class="reel" id="reel3">
+                <div class="symbol">🌸</div>
+                <div class="symbol">❤️</div>
+                <div class="symbol">🎁</div>
+                <div class="symbol">👩</div>
+                <div class="symbol">🌹</div>
+            </div>
+        </div>
+        
+        <div id="controls">
+            <button id="spin-btn">拉桿！</button>
+            <button id="reset-btn">重新開始</button>
+        </div>
+        
+        <div id="game-info">
+            <p>分數: <span id="score">0</span></p>
+            <p>剩餘次數: <span id="spins">10</span></p>
+            <p id="message">點擊「拉桿」開始遊戲！</p>
+        </div>
+        
+        <div id="prizes">
+            <h3>獎勵說明</h3>
+            <ul>
+                <li>3個相同符號: 獲得100分！</li>
+                <li>2個相同符號: 獲得20分！</li>
+                <li>沒有匹配: 獲得5分鼓勵！</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
